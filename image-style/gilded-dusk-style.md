@@ -18,6 +18,14 @@
 
 ---
 
+## Proven Setup (this produced `exact-style-library.png`)
+
+- **Tool:** Higgsfield. Model `nano_banana_pro`, 16:9, 2k. It works on the free plan.
+- **Style references:** your 3 frames with subtitles and watermarks cropped out, saved as `refs/ref1-3.jpg` (Higgsfield media ids `3cc3da18…`, `3bef6fa3…`, `29986168…`).
+- **Prompt formula:** "Paint a NEW scene in the EXACT same painting style as the reference images: same 19th-century academic oil painting technique, same loose visible impasto brushstrokes, same warm amber, ochre and raw-umber palette under aged yellowed varnish, same golden chiaroscuro lighting, same soft atmospheric haze and canvas texture. Do not copy the reference compositions. Scene: **[YOUR SCENE]**. Off-center rule-of-thirds composition, cinematic 16:9, contemplative mood, museum masterpiece. No text, no watermark, no subtitles, no frame."
+
+The reference images are what lock in the exact look. A text prompt by itself only gets close.
+
 ## The Exact Recipe (use this to generate more)
 
 **Master prompt (paste this, then replace the bracketed scene):**
